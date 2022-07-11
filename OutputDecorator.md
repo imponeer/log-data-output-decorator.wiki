@@ -1,5 +1,4 @@
-##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!
-# Imponeer\Decorators\LogDataOutput\OutputDecorator
+##### Notice: Wiki was automatic generated from project sources as project API documentation. Do not edit manually!# Imponeer\Decorators\LogDataOutput\OutputDecorator
 
 Small decorator that extends @Symfony OutputInterface delivered class with few options for easier to log data
 
