@@ -25,6 +25,7 @@ Symfony\Component\Console\Output\OutputInterface
 |[isVerbose](#outputdecoratorisverbose)||
 |[isVeryVerbose](#outputdecoratorisveryverbose)||
 |[msg](#outputdecoratormsg)|Prints simple message|
+|[renderIndentString](#outputdecoratorrenderindentstring)|Renders current indent string|
 |[resetIndent](#outputdecoratorresetindent)|Resets indent|
 |[setDecorated](#outputdecoratorsetdecorated)||
 |[setFormatter](#outputdecoratorsetformatter)|Sets current output formatter instance.|
@@ -380,6 +381,32 @@ Prints simple message
 **Return Values**
 
 `void`
+
+
+<hr />
+
+
+### OutputDecorator::renderIndentString
+
+**Description**
+
+```php
+public renderIndentString (void)
+```
+
+Renders current indent string
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`string`
+
+
 
 
 <hr />
